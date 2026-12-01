@@ -3,144 +3,477 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#124c37">
 <title>Anjo Web Solutions | Websites & Business Systems</title>
-<meta name="description" content="Modern, practical and budget-friendly websites and business systems for small businesses.">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<meta name="description" content="Modern websites, online ordering, POS and business management systems for small businesses.">
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
 <style>
-:root{--green:#124c37;--bright:#20a875;--light:#eaf6f0;--dark:#15251e;--muted:#66756d}
+:root{
+ --green:#124c37;
+ --bright:#20a875;
+ --light:#eaf6f0;
+ --dark:#15251e;
+ --muted:#66756d;
+ --border:#e5eee8;
+}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{font-family:Inter,Arial,sans-serif;color:var(--dark);background:#fff;line-height:1.6}
-header{position:sticky;top:0;z-index:10;background:#ffffffed;backdrop-filter:blur(12px);border-bottom:1px solid #e8eee9}
-nav{max-width:1100px;margin:auto;padding:16px 6%;display:flex;justify-content:space-between;align-items:center}
-.logo{font-size:19px;font-weight:800;color:var(--green)}
+body{
+ font-family:Inter,Arial,sans-serif;
+ color:var(--dark);
+ background:#fff;
+ line-height:1.6;
+}
+a{text-decoration:none}
+header{
+ position:sticky;top:0;z-index:100;
+ background:#ffffffed;
+ backdrop-filter:blur(14px);
+ border-bottom:1px solid var(--border);
+}
+nav{
+ max-width:1100px;margin:auto;padding:15px 6%;
+ display:flex;justify-content:space-between;
+ align-items:center;
+}
+.logo{font-size:18px;font-weight:900;color:var(--green)}
 .logo span{color:var(--bright)}
-nav a{color:var(--dark);text-decoration:none;font-size:13px;font-weight:600}
-.links{display:flex;gap:17px;align-items:center}
-.hero{background:linear-gradient(135deg,#f0faf4,#fff);padding:90px 7% 85px}
+.links{display:flex;gap:22px;align-items:center}
+.links a{font-size:12px;font-weight:700;color:var(--dark)}
+.links a:hover{color:var(--bright)}
+.hero{
+ background:linear-gradient(135deg,#eaf8f0,#fff 65%);
+ padding:95px 7% 90px;
+ overflow:hidden;
+}
 .hero-inner{max-width:1000px;margin:auto}
-.tag{display:inline-block;background:#d9f2e5;color:#13734c;padding:7px 13px;border-radius:30px;font-size:12px;font-weight:700}
-h1{font-size:clamp(38px,7vw,66px);line-height:1.1;letter-spacing:-2px;margin:23px 0}
+.tag{
+ display:inline-block;background:#d9f2e5;
+ color:#13734c;padding:7px 13px;
+ border-radius:30px;font-size:11px;font-weight:800;
+ letter-spacing:.5px;
+}
+h1{
+ font-size:clamp(39px,7vw,68px);
+ line-height:1.1;letter-spacing:-2.5px;
+ margin:23px 0;
+}
 h1 span{color:var(--bright)}
-.hero p{max-width:570px;color:var(--muted);font-size:16px}
+.hero p{
+ max-width:590px;color:var(--muted);font-size:15px;
+}
 .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
-.btn{display:inline-block;padding:13px 20px;border-radius:9px;text-decoration:none;font-weight:700;font-size:14px}
+.btn{
+ display:inline-block;padding:13px 21px;
+ border-radius:9px;font-weight:800;font-size:13px;
+ transition:.25s;
+}
+.btn:hover{transform:translateY(-3px)}
 .primary{background:var(--green);color:white}
 .secondary{border:1px solid #cbd9d0;color:var(--green)}
-section{padding:70px 7%}
+section{padding:75px 7%}
 .container{max-width:1000px;margin:auto}
-.section-tag{color:var(--bright);font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:2px}
-h2{font-size:32px;line-height:1.2;margin:10px 0 16px}
-.intro{color:var(--muted);max-width:620px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:17px;margin-top:30px}
-.card{padding:24px;border:1px solid #e6eee9;border-radius:15px;background:#fff}
-.card .symbol{font-size:27px}
-.card h3{font-size:17px;margin:12px 0 7px}
+.section-tag{
+ color:var(--bright);font-size:11px;
+ font-weight:900;text-transform:uppercase;
+ letter-spacing:2px;
+}
+h2{font-size:clamp(27px,4vw,36px);line-height:1.2;margin:10px 0 15px;letter-spacing:-1px}
+.intro{color:var(--muted);max-width:650px;font-size:14px}
+.grid{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+ gap:17px;margin-top:30px;
+}
+.card{
+ padding:24px;border:1px solid var(--border);
+ border-radius:15px;background:white;
+ transition:.25s;
+}
+.card:hover{
+ transform:translateY(-5px);
+ box-shadow:0 12px 30px #124c3710;
+}
+.symbol{font-size:27px}
+.card h3{font-size:16px;margin:12px 0 7px}
 .card p{font-size:13px;color:var(--muted)}
 .project{background:var(--light)}
-.project-card{background:white;border-radius:16px;overflow:hidden;border:1px solid #dcebe2}
-.project-preview{height:145px;background:linear-gradient(135deg,#124c37,#20a875);display:grid;place-items:center;color:white;font-size:25px;font-weight:800}
-.project-info{padding:23px}
-.project-info p{font-size:13px;color:var(--muted);margin:8px 0 15px}
-.project-info a{color:#138358;font-size:13px;font-weight:700;text-decoration:none}
-.about{background:#fff}
-.contact{background:var(--green);color:white}
-.contact p{color:#d5e9df;max-width:550px}
-.contact .btn{background:white;color:var(--green);margin-top:22px}
-footer{text-align:center;padding:23px;color:var(--muted);font-size:12px}
-@media(max-width:520px){.links{gap:10px}.links a{font-size:11px}.hero{padding-top:65px}section{padding:55px 6%}}
+.project-card{
+ background:white;border-radius:18px;
+ overflow:hidden;border:1px solid #dcebe2;
+ margin-top:30px;
+}
+.project-head{
+ background:linear-gradient(120deg,#124c37,#168456,#20a875);
+ padding:32px;color:white;
+}
+.project-head h3{font-size:25px;font-weight:900}
+.project-head p{font-size:12px;color:#d8f1e4;margin-top:5px}
+.project-body{padding:25px}
+.project-description{
+ color:var(--muted);font-size:13px;
+ max-width:700px;
+}
+.preview-grid{
+ display:grid;
+ grid-template-columns:repeat(3,1fr);
+ gap:12px;margin-top:24px;
+}
+.preview{
+ border:1px solid var(--border);
+ border-radius:12px;overflow:hidden;
+ background:#f8fbf9;
+}
+.preview-top{
+ padding:9px 11px;background:#124c37;
+ color:white;font-size:10px;font-weight:800;
+}
+.preview-content{padding:12px;min-height:115px}
+.fake-title{font-size:12px;font-weight:900;color:var(--green)}
+.fake-sub{font-size:9px;color:var(--muted);margin:4px 0 9px}
+.fake-item{
+ display:flex;justify-content:space-between;
+ padding:6px 0;border-bottom:1px solid #e5eee8;
+ font-size:9px;color:var(--dark);
+}
+.fake-number{
+ font-size:20px;font-weight:900;color:var(--green);
+}
+.fake-label{font-size:9px;color:var(--muted)}
+.fake-btn{
+ display:inline-block;background:var(--bright);
+ color:white;padding:5px 9px;
+ border-radius:5px;font-size:9px;margin-top:8px;
+}
+.features{
+ display:grid;grid-template-columns:repeat(2,1fr);
+ gap:10px;margin-top:23px;
+}
+.feature{
+ font-size:12px;color:var(--dark);
+ display:flex;gap:8px;align-items:center;
+}
+.check{color:var(--bright);font-weight:900}
+.project-actions{
+ display:flex;gap:10px;flex-wrap:wrap;
+ margin-top:25px;
+}
+.project-actions .btn{font-size:12px}
+.why{background:#fff}
+.contact{
+ background:linear-gradient(135deg,#124c37,#176e4b);
+ color:white;text-align:center;
+}
+.contact .container{max-width:650px}
+.contact p{color:#d5e9df;font-size:14px}
+.contact .btn{
+ background:white;color:var(--green);
+ margin-top:24px;
+}
+.contact .section-tag{color:#83e4b4}
+footer{
+ text-align:center;padding:25px;
+ color:var(--muted);font-size:11px;
+ border-top:1px solid var(--border);
+}
+footer span{color:var(--bright)}
+@keyframes fadeUp{
+ from{opacity:0;transform:translateY(20px)}
+ to{opacity:1;transform:translateY(0)}
+}
+.hero-inner{animation:fadeUp .8s ease}
+@media(max-width:600px){
+ nav{padding:14px 5%}
+ .logo{font-size:14px}
+ .links{gap:11px}
+ .links a{font-size:10px}
+ .hero{padding:70px 6%}
+ section{padding:58px 6%}
+ .preview-grid{grid-template-columns:1fr}
+ .preview-content{min-height:100px}
+ .features{grid-template-columns:1fr}
+ .project-body{padding:18px}
+}
+@media(prefers-reduced-motion:reduce){
+ *,*::before,*::after{
+  scroll-behavior:auto!important;
+  animation:none!important;
+  transition:none!important;
+ }
+}
 </style>
 </head>
+
 <body>
+
 <header>
 <nav>
-<div class="logo">ANJO<span>.</span>WEB SOLUTIONS</div>
-<div class="links">
-<a href="#services">Services</a>
-<a href="#projects">Projects</a>
-<a href="#contact">Contact</a>
-</div>
+ <div class="logo">ANJO<span>.</span>WEB SOLUTIONS</div>
+ <div class="links">
+  <a href="#services">Services</a>
+  <a href="#projects">Projects</a>
+  <a href="#about">About</a>
+  <a href="#contact">Contact</a>
+ </div>
 </nav>
 </header>
 
 <main>
+
+<!-- HERO -->
 <div class="hero">
 <div class="hero-inner">
-<div class="tag">WEBSITE & BUSINESS SYSTEM DEVELOPER</div>
-<h1>Helping Small Businesses <span>Go Digital.</span></h1>
-<p>I create modern websites and practical business systems designed to help small businesses manage their operations and reach more customers.</p>
-<div class="actions">
-<a class="btn primary" href="#projects">View My Projects ↗</a>
-<a class="btn secondary" href="#contact">Let's Talk</a>
-</div>
+ <div class="tag">WEBSITE & BUSINESS SYSTEM DEVELOPER</div>
+
+ <h1>Helping Small Businesses <span>Go Digital.</span></h1>
+
+ <p>
+ I create modern websites and practical business systems
+ designed to help small businesses manage their operations,
+ serve customers, and grow online.
+ </p>
+
+ <div class="actions">
+  <a class="btn primary" href="#projects">Explore My Work ↗</a>
+  <a class="btn secondary" href="#contact">Start a Project</a>
+ </div>
 </div>
 </div>
 
-<section id="about" class="about">
+<!-- ABOUT -->
+<section id="about">
 <div class="container">
-<div class="section-tag">ABOUT ME</div>
-<h2>Technology for every small business.</h2>
-<p class="intro">I build simple, useful, and budget-conscious digital solutions for small business owners and startups. My goal is to make technology more accessible, even for businesses just getting started.</p>
+ <div class="section-tag">ABOUT ME</div>
+ <h2>Technology for every small business.</h2>
+ <p class="intro">
+ I'm a website and business system developer focused on
+ creating useful, modern, and budget-conscious digital
+ solutions for small businesses and startups.
+ My goal is to help business owners use technology
+ to simplify their daily operations.
+ </p>
 </div>
 </section>
 
-<section id="services">
+<!-- SERVICES -->
+<section id="services" style="background:#f8fbf9">
 <div class="container">
-<div class="section-tag">WHAT I DO</div>
-<h2>My Services</h2>
-<p class="intro">Practical digital solutions to help your business work smarter.</p>
-<div class="grid">
-<div class="card"><div class="symbol">🌐</div><h3>Business Websites</h3><p>Professional websites to introduce your business and showcase your products or services.</p></div>
-<div class="card"><div class="symbol">🛒</div><h3>Online Ordering</h3><p>Let customers browse products and place orders through your website.</p></div>
-<div class="card"><div class="symbol">📊</div><h3>Admin Dashboard</h3><p>Manage orders, products, and business information in one place.</p></div>
-<div class="card"><div class="symbol">🧾</div><h3>POS Systems</h3><p>Practical point-of-sale tools for cashier and order processing workflows.</p></div>
-<div class="card"><div class="symbol">⚙️</div><h3>Custom Systems</h3><p>Customized website features based on your business needs.</p></div>
-<div class="card"><div class="symbol">📱</div><h3>Mobile-Friendly Design</h3><p>Websites designed to work smoothly on phones, tablets, and computers.</p></div>
-</div>
+ <div class="section-tag">WHAT I DO</div>
+ <h2>Digital Solutions for Your Business</h2>
+ <p class="intro">
+ Practical and customized solutions designed around
+ your business needs.
+ </p>
+
+ <div class="grid">
+
+  <div class="card">
+   <div class="symbol">🌐</div>
+   <h3>Business Websites</h3>
+   <p>Professional websites that showcase your business, products, and services.</p>
+  </div>
+
+  <div class="card">
+   <div class="symbol">🛒</div>
+   <h3>Online Ordering Systems</h3>
+   <p>Allow customers to browse products and place orders online.</p>
+  </div>
+
+  <div class="card">
+   <div class="symbol">📊</div>
+   <h3>Admin Dashboards</h3>
+   <p>Manage orders, products, categories, and business information in one place.</p>
+  </div>
+
+  <div class="card">
+   <div class="symbol">🧾</div>
+   <h3>POS Systems</h3>
+   <p>Digital point-of-sale systems for cashier and order processing workflows.</p>
+  </div>
+
+  <div class="card">
+   <div class="symbol">👥</div>
+   <h3>Staff Management</h3>
+   <p>Role-based staff access and tools for managing business teams.</p>
+  </div>
+
+  <div class="card">
+   <div class="symbol">⚙️</div>
+   <h3>Custom Business Systems</h3>
+   <p>Customized digital features designed around your business workflow.</p>
+  </div>
+
+ </div>
 </div>
 </section>
 
+<!-- PROJECTS -->
 <section id="projects" class="project">
 <div class="container">
-<div class="section-tag">MY WORK</div>
-<h2>Featured Project</h2>
-<p class="intro">A sample of what I can build for a business.</p>
-<div class="grid">
-<div class="project-card">
-<div class="project-preview">CANTEEN HUB</div>
-<div class="project-info">
-<h3>Canteen Hub Mplace</h3>
-<p>An online food ordering and business management system featuring customer ordering, admin dashboard, staff roles, and cashier POS.</p>
-<a href="https://anjodelacruze.github.io/Canteenhubmplace/" target="_blank" rel="noopener">Explore Live Project ↗</a>
-</div>
-</div>
-</div>
+ <div class="section-tag">MY WORK</div>
+ <h2>Featured Project</h2>
+ <p class="intro">
+ Here's a look at a business system I've been developing.
+ </p>
+
+ <div class="project-card">
+
+  <div class="project-head">
+   <div style="font-size:11px;font-weight:700;opacity:.8">
+    FEATURED BUSINESS SYSTEM
+   </div>
+   <h3>CANTEEN HUB</h3>
+   <p>Online Ordering · POS · Business Management</p>
+  </div>
+
+  <div class="project-body">
+
+   <h3 style="font-size:20px">Canteen Hub Mplace</h3>
+
+   <p class="project-description">
+    A digital food ordering and business management
+    platform designed to simplify canteen operations.
+    It combines customer ordering, order management,
+    staff management, and cashier POS functionality.
+   </p>
+
+   <!-- SYSTEM PREVIEW -->
+   <div class="preview-grid">
+
+    <div class="preview">
+     <div class="preview-top">CUSTOMER ORDERING</div>
+     <div class="preview-content">
+      <div class="fake-title">Food Menu</div>
+      <div class="fake-sub">Browse and order your favorites</div>
+      <div class="fake-item">
+       <span>Chicken Adobo</span><b>₱55</b>
+      </div>
+      <div class="fake-item">
+       <span>Fried Chicken</span><b>₱60</b>
+      </div>
+      <div class="fake-btn">Add to Cart +</div>
+     </div>
+    </div>
+
+    <div class="preview">
+     <div class="preview-top">ADMIN DASHBOARD</div>
+     <div class="preview-content">
+      <div class="fake-title">Dashboard Overview</div>
+      <div class="fake-sub">Business management</div>
+      <div class="fake-number">Orders</div>
+      <div class="fake-label">Order and menu management</div>
+      <div class="fake-btn">Manage Business</div>
+     </div>
+    </div>
+
+    <div class="preview">
+     <div class="preview-top">CASHIER POS</div>
+     <div class="preview-content">
+      <div class="fake-title">Point of Sale</div>
+      <div class="fake-sub">Cashier ordering interface</div>
+      <div class="fake-item">
+       <span>Items</span><b>Cart</b>
+      </div>
+      <div class="fake-item">
+       <span>Payment</span><b>Checkout</b>
+      </div>
+      <div class="fake-btn">Process Order</div>
+     </div>
+    </div>
+
+   </div>
+
+   <div class="features">
+    <div class="feature"><span class="check">✓</span> Online Food Ordering</div>
+    <div class="feature"><span class="check">✓</span> Admin Dashboard</div>
+    <div class="feature"><span class="check">✓</span> Cashier POS System</div>
+    <div class="feature"><span class="check">✓</span> Staff Management</div>
+    <div class="feature"><span class="check">✓</span> Menu Management</div>
+    <div class="feature"><span class="check">✓</span> Order Tracking</div>
+   </div>
+
+   <div class="project-actions">
+    <a class="btn primary"
+       href="https://anjodelacruze.github.io/Canteenhubmplace/"
+       target="_blank" rel="noopener">
+       View Live Demo ↗
+    </a>
+
+    <a class="btn secondary" href="#contact">
+       Request a Similar System
+    </a>
+   </div>
+
+  </div>
+ </div>
 </div>
 </section>
 
-<section class="about">
+<!-- WHY CHOOSE ME -->
+<section class="why">
 <div class="container">
-<div class="section-tag">WHY WORK WITH ME</div>
-<h2>Built with your business in mind.</h2>
-<div class="grid">
-<div class="card"><h3>🤝 Personal Approach</h3><p>Solutions planned around your actual business needs.</p></div>
-<div class="card"><h3>💡 Practical Design</h3><p>Simple layouts that customers and staff can understand.</p></div>
-<div class="card"><h3>🌱 Small Business Focus</h3><p>Digital solutions with growing businesses in mind.</p></div>
-</div>
+ <div class="section-tag">WHY WORK WITH ME</div>
+ <h2>Built with your business in mind.</h2>
+
+ <div class="grid">
+
+  <div class="card">
+   <div class="symbol">🤝</div>
+   <h3>Personal Approach</h3>
+   <p>Solutions planned around your actual business requirements.</p>
+  </div>
+
+  <div class="card">
+   <div class="symbol">💡</div>
+   <h3>Practical Design</h3>
+   <p>Simple and intuitive interfaces for customers and staff.</p>
+  </div>
+
+  <div class="card">
+   <div class="symbol">📱</div>
+   <h3>Mobile-Friendly</h3>
+   <p>Designed to work across phones, tablets, and computers.</p>
+  </div>
+
+  <div class="card">
+   <div class="symbol">🌱</div>
+   <h3>Small Business Focus</h3>
+   <p>Digital solutions with growing businesses in mind.</p>
+  </div>
+
+ </div>
 </div>
 </section>
 
+<!-- CONTACT -->
 <section id="contact" class="contact">
 <div class="container">
-<div class="section-tag">GET IN TOUCH</div>
-<h2>Let's build something for your business.</h2>
-<p>Have a small business or an idea for a website? Send me a message and let's discuss a solution that fits your needs and budget.</p>
-<a class="btn" href="https://www.facebook.com/" target="_blank" rel="noopener">Message Me on Facebook ↗</a>
+ <div class="section-tag">LET'S WORK TOGETHER</div>
+
+ <h2>Ready to bring your business online?</h2>
+
+ <p>
+ Have a small business, restaurant, canteen, or startup?
+ Let's discuss a website or business system
+ that fits your needs and budget.
+ </p>
+
+ <a class="btn"
+    href="https://www.facebook.com/"
+    target="_blank" rel="noopener">
+    Message Me on Facebook ↗
+ </a>
 </div>
 </section>
+
 </main>
-<footer>© 2026 Anjo Web Solutions. Built with purpose.</footer>
+
+<footer>
+ © 2026 <span>Anjo Web Solutions.</span> Built with purpose.
+</footer>
+
 </body>
 </html>
